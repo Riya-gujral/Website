@@ -132,7 +132,7 @@ const featuredWorks = [
   },
   {
     id: 3,
-    image: "/IMG_1054.JPG",
+    image: "/IMG_1054.webp",
     text: "A Glimpse of Beauty, A Story of Soul",
 subtitle: "CAPTURING THE ESSENCE OF YOU",
     // category: "Portrait Photography",
