@@ -114,51 +114,57 @@ import Autoplay from "embla-carousel-autoplay";
 import { useRef } from "react";
 
 const featuredWorks = [
-  //  {
-  //  id: 2,
-  //   image: "/Br.jpeg", 
   
-  // },
   {
     id: 1,
-    image: "/wed.JPG",
+    image: "/wed.webp",
+
+      text: "Where Love Becomes a Memory",
+    subtitle: "THE ART OF WEDDING PHOTOGRAPHY",
     // category: "Wedding Photography",
     // description: "A celebration of love — captured through our lens.",  
   },
    {
    id: 2,
-    image: "/Br.jpeg", 
-  
+    image: "/Br.webp", 
+  text: "Grace in Every Detail",
+    subtitle: "A BRIDAL STORY",
   },
   {
     id: 3,
-    image: "/IMG_1054.JPG"
+    image: "/IMG_1054.JPG",
+    text: "A Glimpse of Beauty, A Story of Soul",
+subtitle: "CAPTURING THE ESSENCE OF YOU",
     // category: "Portrait Photography",
     // description: "Capturing elegance and emotion through the art of natural portraiture",
   },
   {
     id: 4,
-    image: "/black-white-img.jpeg",
-  //   // category: "Event Photography" ,
-  //   // description: "Dynamic and engaging coverage of professional gatherings",
-
-  //    category: "Elegant Wedding Photography",
-  //     description: "Capturing timeless moments with grace, style, and creativity.",
+    image: "/black-white-img.webp",
+    text: "Beauty Beyond the Colours",
+    subtitle: "A STORY IN MONOCHROME",
+  
    },
   {
    id: 5,
-    image: "/SIKH-WED.jpeg", 
+    image: "/SIKH-WED.webp", 
+    text: "A Beautiful Legacy of Love, Culture & Togetherness",
+subtitle: "CELEBRATING THE HEART OF TRADITION",
     //  category: "Elegant Wedding Photography",
     //   description: "Capturing timeless moments with grace, style, and creativity.",
   },
    {
    id: 6,
-    image: "/haldi.jpeg", 
+    image: "/haldi.webp", 
+    text: "Where Laughter Meets Golden Hues",
+subtitle: "MOMENTS OF JOY & TOGETHERNESS",
   
   },
   {
    id: 7,
-     image: "/pre-wed2.jpg", 
+     image: "/pre-wed2.webp", 
+     text: "Before the Vows, A Thousand Beautiful Memories",
+subtitle: "CAPTURING THE MAGIC BEFORE FOREVER",
   
   },
 ];
@@ -198,13 +204,32 @@ export function FeaturedWork() {
                 className="w-full h-full object-cover object-center"
               />
 
-              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent flex items-end">
-                <div className="p-8 md:p-12 max-w-3xl">
+              {/* <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent flex items-end"> */}
+                {/* <div className="p-8 md:p-12 max-w-3xl"> */}
                   {/* <p className="opacity-70 mb-2 tracking-wider">{work.category}</p>
                   <p className="opacity-80">{work.description}</p> */}
-                </div>
-              </div>
+                {/* </div> */}
+              {/* </div> */}
 
+
+            <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent flex items-end">
+  <div className="pl-24 pb-12 md:pl-20 md:pb-16 text-white">
+
+    <p className="text-xs md:text-sm uppercase tracking-[5px] mb-3 opacity-90">
+      {work.subtitle}
+    </p>
+
+    <h2
+      className="text-4xl md:text-6xl lg:text-7xl font-normal italic leading-tight"
+      style={{ fontFamily: "Cormorant Garamond, serif" }}
+    >
+      {work.text}
+    </h2>
+
+    <div className="w-12 h-[1px] bg-white/70 mt-4"></div>
+
+  </div>
+</div>
             </div>
 
           </CarouselItem>
