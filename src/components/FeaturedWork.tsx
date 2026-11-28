@@ -114,59 +114,105 @@ import Autoplay from "embla-carousel-autoplay";
 import { useRef } from "react";
 
 const featuredWorks = [
-  
-  {
-    id: 1,
-    image: "/wed.webp",
 
-      text: "Where Love Becomes a Memory",
-    subtitle: "THE ART OF WEDDING PHOTOGRAPHY",
-    // category: "Wedding Photography",
-    // description: "A celebration of love — captured through our lens.",  
+  
+   {
+    id: 1,
+     image: "/haldi.jpeg", 
+   text: "Where Laughter Meets Golden Hues",
+subtitle: "MOMENTS OF JOY & TOGETHERNESS",
+    
+//     image: "/y-bride.webp",
+
+//     text: "Wrapped in Grace, Written in Love",
+// subtitle: "HER STORY, HER MOMENT",
+//   position: "center 70%",
+
+    
+  },
+  {
+    id:2,
+      image: "/y-bride.webp",
+
+   text: "Wrapped in Grace, Written in Love",
+ subtitle: "HER STORY, HER MOMENT",
+//   position: "center 70%",
+ 
+     
   },
    {
-   id: 2,
-    image: "/Br.webp", 
-  text: "Grace in Every Detail",
-    subtitle: "A BRIDAL STORY",
+   id: 3,
+   image: "/new-pewed.webp",
+     text: "A Beautiful Pause Before Forever",
+      subtitle: "LOVE IN EVERY FRAME",
+        position: "center 70%",
+  },
+
+
+   {
+    id: 4,
+     image: "/new-bride.jpeg", 
+  text: "A Chapter Called Us",
+subtitle: "THE BEGINNING OF SOMETHING BEAUTIFUL",
+   
   },
   {
-    id: 3,
+    id: 5,
     image: "/IMG_1054.webp",
     text: "A Glimpse of Beauty, A Story of Soul",
 subtitle: "CAPTURING THE ESSENCE OF YOU",
-    // category: "Portrait Photography",
-    // description: "Capturing elegance and emotion through the art of natural portraiture",
+   
   },
+  
   {
-    id: 4,
+    id: 6,
     image: "/black-white-img.webp",
     text: "Beauty Beyond the Colours",
     subtitle: "A STORY IN MONOCHROME",
   
    },
   {
-   id: 5,
-    image: "/SIKH-WED.webp", 
+   id: 7,
+    image: "/coupleee (1).webp", 
     text: "A Beautiful Legacy of Love, Culture & Togetherness",
 subtitle: "CELEBRATING THE HEART OF TRADITION",
     //  category: "Elegant Wedding Photography",
     //   description: "Capturing timeless moments with grace, style, and creativity.",
   },
-   {
-   id: 6,
-    image: "/haldi.webp", 
-    text: "Where Laughter Meets Golden Hues",
-subtitle: "MOMENTS OF JOY & TOGETHERNESS",
-  
-  },
+
   {
-   id: 7,
-     image: "/pre-wed2.webp", 
+   id: 8,
+     image: "/ybride1.webp", 
      text: "Before the Vows, A Thousand Beautiful Memories",
 subtitle: "CAPTURING THE MAGIC BEFORE FOREVER",
   
   },
+  {
+   id: 9,
+
+    image: "/new-engagement1.webp", 
+     text: "Some Stories Don't Need Colour",
+subtitle: "JUST LIGHT, SHADOW & EMOTION",
+//      image: "/new-bride.jpeg", 
+//     text: "In Her Own Kind of Beautiful",
+// subtitle: "THE BEAUTY OF HER BEGINNING",
+  
+  },
+  {
+   id: 10,
+     image: "/stand-bride.webp", 
+    text: "The Art of Her Elegance",
+subtitle: "A BRIDAL PORTRAIT",
+  
+  },
+   {
+   id: 11,
+     image: "/new-engagement.webp", 
+     text: "Some Stories Don't Need Colour",
+subtitle: "JUST LIGHT, SHADOW & EMOTION",
+  
+  }, 
+
 ];
 
 export function FeaturedWork() {
@@ -202,6 +248,8 @@ export function FeaturedWork() {
                 src={work.image}
                 // alt={work.category}
                 className="w-full h-full object-cover object-center"
+
+                 style={{ objectPosition: work.position || "center"}}
               />
 
               {/* <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent flex items-end"> */}

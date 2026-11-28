@@ -554,34 +554,32 @@ const portfolioImages = {
   all: [
     {
       id: 1,
-      url: "/IMG_1054.JPG",
-      category: "weddings",
-      title: "Engagement",
+      url: "/pre-wed777.webp",
+     category: "portraits",
+      title: "Pre-Wedding Shoot",
     },
     {
       id: 2,
-      url: "/pre-wed2.jpg",
+       url: "/wed_k.jpeg",
+      category: "weddings",
+      title: "Wedding Shoot",
+    },
+    {
+      id: 3,
+      url: "/couple-stand.JPG",
+       category: "engagement",
+      title: "Engagement",
+     
+    },
+    {
+      id: 4,
+      url: "/new-pewed.webp",
       category: "portraits",
       title: "Pre-Wedding Shoot",
     },
     {
-      id: 3,
-      url: "/haldi.jpeg",
-      category: "weddings",
-      title: "Wedding Shoot ",
-      // url: "/Pranjal.JPG",
-      // category: "celebrity",
-      // title: "Celebrity Shoot",
-    },
-    {
-      id: 4,
-      url: "/radhika.JPG",
-      category: "bridal",
-      title: "Bridal Shoot",
-    },
-    {
       id: 5,
-      url: "/couplee.JPG",
+      url: "/coupleee (1).webp",
       category: "weddings",
       title: "Wedding Shoot ",
     },
@@ -590,49 +588,50 @@ const portfolioImages = {
 
     {
       id: 6,
-      url: "/bridal_stand.JPG",
+      url: "/Br.webp",
       category: "bridal",
-      title: "Bridal Shoot – Closeup",
+      title: "Bridal Shoot ",
     },
 
     {
       id: 7,
-      url: "/stair.JPG",
-      category: "weddings",
-      title: "Wedding Shoot ",
+      // url: "/stair.JPG",
+      url: "/new-engagement.webp",
+      category: "engagement",
+      title: "Engagement",
     },
 
     {
       id: 8,
-      url: "/couple-stand.JPG",
-      category: "weddings",
-      title: "Wedding Shoot",
+      url: "/y-prewed.webp",
+      category: "portraits",
+      title: "Pre-Wedding Shoot",
     },
 
     {
       id: 9,
-      url: "/pre-wed3.jpg",
-      category: "portraits",
-      title: "Pre-Wedding Shoot",
+      url: "/new-bride.jpeg",
+      category: "bridal",
+      title: "Bridal Shoot",
     },
 
     {
       id: 10,
-      url: "/pre-wed5.jpg",
-      category: "portraits",
-      title: "Pre-Wedding Shoot",
+      url: "/ybride1.webp",
+     category: "bridal",
+      title: "Bridal Shoot",
     },
 
     {
       id: 11,
-      url: "/pre-wed4.jpg",
-      category: "portraits",
-      title: "Pre-Wedding Shoot",
+      url: "/stand-bride.webp",
+        category: "bridal",
+      title: "Bridal Shoot",
     },
 
     {
       id: 12,
-      url: "/wed_k.jpeg",
+      url: "/IMAGE3.webp",
       category: "weddings",
       title: "Wedding Shoot",
     },
@@ -646,25 +645,173 @@ const portfolioImages = {
 
     {
       id: 14,
-      url: "/SIKH-WED.jpeg",
+       url: "/SIKH-WED.webp",
       category: "weddings",
       title: "Wedding Shoot",
     },
 
     {
       id: 15,
-      url: "/SIKH-WED2.jpeg",
+      url: "/Standimg.webp",
+      category: "weddings",
+     title: "Wedding Shoot",
+    },
+     {
+      id: 16,
+       url: "/radhika.webp",
+      category: "bridal",
+      title: "Bridal Shoot",
+    },
+
+    {
+      id: 17,
+       url: "/bridal_stand.webp",
+       category: "bridal",
+      title: "Bridal Shoot",
+    },
+    {
+      id: 18,
+       url: "/ybride1.webp",
+      category: "bridal",
+      title: "Bridal Shoot",
+    },
+    {
+      id: 19,
+       url: "/black-white-img.webp",
+       category: "bridal",
+      title: "Bridal Shoot",
+    },
+    {
+      id: 20,
+       url: "/wed.webp",
+      category: "weddings",
+      title: "Wedding Shoot",
+
+    },
+     {
+      id: 21,
+       url: "/couplee.webp",
       category: "weddings",
       title: "Wedding Shoot",
     },
+
+    {
+      id:22,
+      url:"/IMG_1054.webp",
+      category: "engagement",
+      title:"Engagement Shoot",
+        
+    },
+{
+      id:23,
+      url:"/stair.webp",
+      category: "engagement",
+      title:"Engagement Shoot",
+        
+    },
+    {
+      id:24,
+      url:"/poster.webp",
+      category: "engagement",
+      title:"Engagement Shoot",
+        
+    },
+     {
+      id:25,
+      url:"/new-engagement1.webp",
+      category: "engagement",
+      title:"Engagement Shoot",
+        
+    },
+     {
+      id:26,
+      url:"/engagement.webp",
+      category: "engagement",
+      title:"Engagement Shoot",
+        
+    },
+     {
+      id: 27,
+    url: "/eng111.webp",
+       category: "engagement",
+      title:"Engagement Shoot",
+     },
+{
+      id: 28,
+      url: "/pre-wed2.webp",
+      category: "portraits",
+      title: "Pre-Wedding Shoot",
+    },
+{
+      id: 29,
+      url: "/pre-wed5.webp",
+      category: "portraits",
+      title: "Pre-Wedding Shoot",
+    },
+    {
+      id: 30,
+      url: "/pre-wed111.webp",
+      category: "portraits",
+      title: "Pre-Wedding Shoot",
+    },
+    //   {
+    //   id: 31,
+    //   url: "/pre-wed777.webp",
+    //   category: "portraits",
+    //   title: "Pre-Wedding Shoot",
+    // },
+      {
+      id: 32,
+      url: "/pre-wed666.webp",
+      category: "portraits",
+      title: "Pre-Wedding Shoot",
+    },
+      {
+      id: 33,
+      url: "/pre-wed222.webp",
+      category: "portraits",
+      title: "Pre-Wedding Shoot",
+    },
+      {
+      id: 30,
+      url: "/pre-wed333.webp",
+      category: "portraits",
+      title: "Pre-Wedding Shoot",
+    },
+      {
+      id: 30,
+      url: "/pre-wed 555.webp",
+      category: "portraits",
+      title: "Pre-Wedding Shoot",
+    },
+       
+     {
+        id: 30,
+        url: "/pre-wed444.webp",
+    category: "portraits",
+      title: "Pre-Wedding Shoot",
+ },
+  {
+      id: 31,
+      url: "/y-bride.webp",
+      category: "bridal",
+      title: "Bridal Shoot ",
+    },
+
   ],
 };
 
 export function Portfolio() {
+  // const getFilteredImages = (category: string) => {
+  //   if (category === "all") return portfolioImages.all;
+  //   return portfolioImages.all.filter((img) => img.category === category);
+  // };
+
   const getFilteredImages = (category: string) => {
-    if (category === "all") return portfolioImages.all;
-    return portfolioImages.all.filter((img) => img.category === category);
-  };
+  if (category === "all") return portfolioImages.all.slice(0, 12);
+
+  return portfolioImages.all.filter((img) => img.category === category);
+};
 
   const ImageGrid = ({
     images,
@@ -711,7 +858,7 @@ export function Portfolio() {
             <TabsTrigger value="all">All</TabsTrigger>
             <TabsTrigger value="weddings">Weddings</TabsTrigger>
             <TabsTrigger value="portraits">Pre-Wedding</TabsTrigger>
-            {/* <TabsTrigger value="celebrity">Celebrity Shoots</TabsTrigger> */}
+            <TabsTrigger value="engagement">Engagement Shoots</TabsTrigger>
             <TabsTrigger value="bridal">Bridal Shoot</TabsTrigger>
           </TabsList>
 
@@ -727,9 +874,9 @@ export function Portfolio() {
             <ImageGrid images={getFilteredImages("portraits")} />
           </TabsContent>
 
-          {/* <TabsContent value="celebrity">
-            <ImageGrid images={getFilteredImages("celebrity")} />
-          </TabsContent> */}
+          <TabsContent value="engagement">
+            <ImageGrid images={getFilteredImages("engagement")} />
+          </TabsContent>
 
           <TabsContent value="bridal">
             <ImageGrid images={getFilteredImages("bridal")} />
